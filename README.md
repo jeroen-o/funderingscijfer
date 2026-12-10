@@ -5,6 +5,7 @@ Statische site van Funderingscijfer.nl (GitHub Pages, geen build-step).
 | Bestand | Pagina |
 |---|---|
 | `index.html` | Home: de funderingscijfer-tool |
+| `achtergrond.html` | Achtergrond: begrippen 2027, risicoklassen, NHG-toetskader, rekenhulp |
 | `over.html` | Over: Funderingscijfer voor de hypotheekadviseur |
 | `oproep.html` | Oproep aan de overheid |
 | `opinie.html` | Opiniestuk funderingsrisico 2026 |

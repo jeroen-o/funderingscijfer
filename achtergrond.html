@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Achtergrond funderingsrisico, taxatie en NHG - Funderingscijfer.nl</title>
+<meta name="description" content="Nieuwe begrippen per 1 januari 2027, risicoklassen A t/m E, het NHG-toetskader funderingsrisico en een rekenhulp voor de financieringslast.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,700;9..144,900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--hb:#003057;--ink:#0A1628;--ink3:#2E4A72;--amber:#E5A138;--sand:#F4F7F9;--white:#fff;--muted:#5B6E88;--border:#DDE4EE;--sh:0 2px 20px rgba(10,22,40,.08),0 0 0 1px rgba(10,22,40,.06)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Outfit',sans-serif;background:var(--sand);color:var(--ink);font-size:16px;line-height:1.7;overflow-x:hidden}
+.hero{background:var(--hb);padding:0 16px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 70% 50%,rgba(229,161,56,.13),transparent 70%);pointer-events:none}
+.hero-in{max-width:760px;margin:0 auto;padding:44px 0 64px;position:relative}
+.kicker{display:inline-block;background:var(--amber);color:var(--hb);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-bottom:16px}
+.hero h1{font-family:'Fraunces',serif;font-size:clamp(26px,5vw,40px);font-weight:700;color:#fff;line-height:1.2;letter-spacing:-.02em}
+.hero p{margin-top:12px;font-size:16px;color:rgba(255,255,255,.65);font-weight:300;max-width:600px}
+.wrap{max-width:760px;margin:-36px auto 0;padding:0 16px 60px;position:relative}
+.doc{background:var(--white);border-radius:16px;box-shadow:var(--sh);padding:40px 44px}
+.doc h2{font-family:'Fraunces',serif;font-size:24px;font-weight:700;color:var(--hb);line-height:1.3;margin:36px 0 12px;letter-spacing:-.01em}
+.doc h2:first-child{margin-top:0}
+.doc h3{font-size:14px;font-weight:700;color:var(--ink3);letter-spacing:.06em;text-transform:uppercase;margin:24px 0 8px}
+.doc p{margin-bottom:14px}
+.doc ul,.doc ol{margin:0 0 16px 22px}
+.doc li{margin-bottom:8px;padding-left:4px}
+.doc li::marker{color:var(--amber);font-weight:700}
+.doc strong{color:var(--hb)}
+.doc a{color:var(--hb);font-weight:600;text-decoration-color:var(--amber);text-underline-offset:3px}
+.lead{font-size:18px;color:var(--ink3)}
+.callout{background:#FFF7E8;border-left:4px solid var(--amber);border-radius:0 10px 10px 0;padding:16px 20px;margin:20px 0}
+.callout p:last-child{margin-bottom:0}
+.quote{font-family:'Fraunces',serif;font-size:21px;font-weight:700;color:var(--hb);line-height:1.4;border-left:4px solid var(--amber);padding:4px 0 4px 20px;margin:24px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0 20px}
+.two>div{background:var(--sand);border-radius:12px;padding:18px 20px}
+.two h3{margin-top:0}
+.two p:last-child{margin-bottom:0}
+.sig{margin-top:32px;padding-top:20px;border-top:1px solid var(--border)}
+.cta{display:inline-block;margin-top:8px;background:var(--amber);color:var(--hb)!important;text-decoration:none!important;padding:12px 22px;border-radius:10px;font-weight:700}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:2px 16px;font-size:14px;margin-bottom:24px;color:var(--muted)}
+.meta dt{font-weight:600}.meta dd{color:var(--ink)}
+.addr{font-size:14px;color:var(--muted);margin-bottom:20px;line-height:1.6}
+.src{font-size:13px;color:var(--muted);margin-top:28px;padding-top:16px;border-top:1px solid var(--border)}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:0 16px 40px}
+@media(max-width:640px){.doc{padding:26px 20px}.two{grid-template-columns:1fr}.quote{font-size:18px}}
+@media print{.hero{background:none}.hero h1,.hero p{color:#000}.wrap{margin-top:0}.doc{box-shadow:none;padding:0}}
+</style>
+</head>
+<body>
+<!-- fc-nav -->
+<style>
+.fcnav{background:#00243f;font-family:'Outfit','Segoe UI',Arial,sans-serif;position:relative;z-index:50}
+.fcnav-in{max-width:1080px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.fcnav-brand{font-family:'Fraunces',Georgia,serif;font-weight:900;font-size:18px;color:#fff;text-decoration:none;letter-spacing:-.01em;margin-right:auto}
+.fcnav-brand span{color:#E5A138}
+.fcnav-links{display:flex;flex-wrap:wrap;gap:2px 4px;list-style:none;margin:0;padding:0}
+.fcnav-links a{display:block;padding:6px 9px;border-radius:6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.75);text-decoration:none}
+.fcnav-links a:hover{background:rgba(255,255,255,.08);color:#fff}
+.fcnav-links a[aria-current=page]{color:#E5A138}
+.fcnav-links .ext a{color:rgba(255,255,255,.45)}
+.fcnav-links .sep{width:1px;background:rgba(255,255,255,.15);margin:4px 6px}
+@media(max-width:640px){.fcnav-brand{width:100%}.fcnav-links .sep{display:none}}
+@media print{.fcnav{display:none}}
+</style>
+<nav class="fcnav" aria-label="Hoofdmenu"><div class="fcnav-in">
+<a class="fcnav-brand" href="/">Funderingscijfer<span>.</span>nl</a>
+<ul class="fcnav-links">
+<li><a href="/">Home</a></li>
+<li><a href="/achtergrond.html" aria-current="page">Achtergrond</a></li>
+<li><a href="/over.html">Over</a></li>
+<li><a href="/oproep.html">Oproep</a></li>
+<li><a href="/opinie.html">Opinie</a></li>
+<li><a href="/nvm-standpunt.html">NVM standpunt</a></li>
+</ul></div></nav>
+<!-- /fc-nav -->
+<style>
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.toc a{display:inline-block;padding:6px 12px;border-radius:20px;background:var(--sand);border:1px solid var(--border);font-size:13px;font-weight:600;text-decoration:none}
+.toc a:hover{border-color:var(--amber)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 20px}
+.step{background:var(--sand);border-radius:12px;padding:16px 18px;border-top:4px solid var(--hb)}
+.step .nr{font-family:'Fraunces',serif;font-weight:900;font-size:22px;color:var(--amber);line-height:1}
+.step .oud{font-size:13px;color:var(--muted);margin-top:8px;text-decoration:line-through}
+.step .nieuw{font-weight:700;color:var(--hb);margin-top:2px}
+.step p{font-size:14px;margin:8px 0 0}
+.tbl{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0 20px}
+.tbl th{background:var(--hb);color:#fff;text-align:left;padding:10px 12px;font-weight:600}
+.tbl th:first-child{border-radius:8px 0 0 0}.tbl th:last-child{border-radius:0 8px 0 0}
+.tbl td{padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+.tbl tr:nth-child(even) td{background:#F8FAFC}
+.tblw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.lbl{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:6px;color:#fff;font-weight:800;font-family:'Fraunces',serif}
+.lA{background:#1B6B3A}.lB{background:#5E9A2E}.lC{background:#D4A00F}.lD{background:#D4660F}.lE{background:#A81C1C}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 20px}
+.flow>div{border-radius:12px;padding:16px 18px;border:1px solid var(--border)}
+.flow h3{margin-top:0}
+.ok{background:#E8F5EE;border-color:#B9DEC8!important}
+.warn{background:#FFEBEB;border-color:#F3C2C2!important}
+.info{background:#EAF2FA;border-color:#C9DBEE!important}
+.calc{background:var(--sand);border-radius:14px;padding:22px;margin:16px 0 20px;border:1px solid var(--border)}
+.calc .row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.calc label{display:block;font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.05em;text-transform:uppercase;margin-bottom:5px}
+.calc input{width:100%;padding:11px 12px;font:inherit;font-size:15px;border:2px solid var(--border);border-radius:9px;background:#fff;color:var(--ink)}
+.calc input:focus{outline:none;border-color:var(--hb)}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.res>div{background:#fff;border-radius:10px;padding:12px 14px;border:1px solid var(--border)}
+.res .k{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.res .v{font-family:'Fraunces',serif;font-size:22px;font-weight:700;color:var(--hb)}
+.res .hl{background:var(--hb);border-color:var(--hb)}.res .hl .k{color:rgba(255,255,255,.6)}.res .hl .v{color:#fff}
+.small{font-size:13px;color:var(--muted)}
+.faq details{border-bottom:1px solid var(--border);padding:12px 0}
+.faq summary{cursor:pointer;font-weight:700;color:var(--hb);list-style:none;position:relative;padding-right:26px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';position:absolute;right:4px;top:-2px;font-size:20px;color:var(--amber)}
+.faq details[open] summary::after{content:'–'}
+.faq details p{margin:10px 0 0}
+@media(max-width:720px){.steps,.flow,.res{grid-template-columns:1fr}.calc .row{grid-template-columns:1fr 1fr}}
+</style>
+<header class="hero"><div class="hero-in">
+<span class="kicker">Achtergrond</span>
+<h1>Funderingsrisico in taxatie en financiering</h1>
+<p>Hoe het funderingsrisico in het taxatierapport terechtkomt, wat de nieuwe begrippen per 1 januari 2027 betekenen en hoe NHG ermee rekent.</p>
+</div></header>
+<main class="wrap"><article class="doc">
+
+<nav class="toc" aria-label="Inhoud">
+<a href="#begrippen">Nieuwe begrippen</a>
+<a href="#risicoklassen">Risicoklassen A–E</a>
+<a href="#taxatie">In de taxatie</a>
+<a href="#nhg">NHG-toetskader</a>
+<a href="#rekenhulp">Rekenhulp</a>
+<a href="#hybride">Hybride taxatie</a>
+<a href="#vragen">Veelgestelde vragen</a>
+</nav>
+
+<h2 id="begrippen">Nieuwe begrippen per 1 januari 2027</h2>
+<p>Sinds 1 april 2026 bevat elk taxatierapport voor woningen een verplichte funderingsparagraaf. Per 1 januari 2027 wordt het Taxatierapport model Woonruimte bijgewerkt en zijn de begrippen officieel hernoemd. In rapporten en communicatie worden voortaan alleen de nieuwe termen gebruikt.</p>
+<div class="steps">
+<div class="step"><div class="nr">1</div><div class="oud">Funderingsrisicorapport</div><div class="nieuw">Funderingsrisico-inschatting</div><p>Bureaustudie op basis van beschikbare data. Geeft een risicoklasse A t/m E. Wordt bij de taxatie verstrekt via het NWWI.</p></div>
+<div class="step"><div class="nr">2</div><div class="oud">QuickScan / Fase 0-onderzoek</div><div class="nieuw">Verkennend funderingsonderzoek</div><p>Onderzoek ter plaatse met uitkomst <strong>laag</strong>, <strong>midden</strong> of <strong>hoog</strong> risico. Maximaal 3 jaar bruikbaar.</p></div>
+<div class="step"><div class="nr">3</div><div class="oud">Fase 1/2-onderzoek</div><div class="nieuw">Uitgebreid funderingsonderzoek</div><p>Diepgaand onderzoek met beoordelingsklasse van <em>voldoende</em> tot <em>slecht</em>.</p></div>
+</div>
+<h3>Wat verandert er in het taxatierapport?</h3>
+<div class="two">
+<div><h3>Wijzigingen</h3><ul>
+<li>Tekstuele aanpassingen in de funderingsterminologie</li>
+<li>De vraag over de betrouwbaarheid van de risicoklasse is verwijderd</li>
+<li>Tekstuele aanpassing bij het energielabel</li></ul></div>
+<div><h3>Nieuwe vragen</h3><ul>
+<li>Andere inschatting indicatieve herstelkosten?</li>
+<li>Verkennend funderingsonderzoek aanwezig? Zo ja, welke beoordelingsklasse?</li>
+<li>Uitgebreid funderingsonderzoek aanwezig? Zo ja, welke beoordelingsklasse?</li></ul></div>
+</div>
+
+<h2 id="risicoklassen">Risicoklassen A t/m E</h2>
+<p>De Funderingsrisico-inschatting kijkt naar twee risico's: <strong>droogstand</strong> (houten palen of oplangers die boven het grondwater komen te staan en gaan rotten) en <strong>paalrot / bacteriële aantasting</strong> (vooral bij grenen palen). Per pand volgt daaruit een risicoklasse.</p>
+<div class="tblw"><table class="tbl">
+<thead><tr><th>Klasse</th><th>Betekenis (vereenvoudigd)</th><th>Gevolg in de taxatie</th></tr></thead>
+<tbody>
+<tr><td><span class="lbl lA">A</span></td><td>Fundering is hersteld, staat op betonpalen of recent onderzoek wijst op een goede kwaliteit.</td><td>Geen verkennend onderzoek nodig</td></tr>
+<tr><td><span class="lbl lB">B</span></td><td>Houten palen staan naar verwachting voldoende diep onder water, of de ondiepe fundering staat op voldoende draagkrachtige grond.</td><td>Geen verkennend onderzoek nodig</td></tr>
+<tr><td><span class="lbl lC">C</span></td><td>Houten palen of ondiepe fundering staan in de marge: grondwater of draagkracht is net (on)voldoende.</td><td>Geen verkennend onderzoek nodig</td></tr>
+<tr><td><span class="lbl lD">D</span></td><td>Houten palen staan te kort of te vaak boven grondwater, of de ondiepe fundering staat op slappe lagen.</td><td>Verkennend funderingsonderzoek verplicht (of reeds beschikbare informatie)</td></tr>
+<tr><td><span class="lbl lE">E</span></td><td>Als D, maar er is ook vastgestelde schade door droogstand, paalrot of verzakking.</td><td>Verkennend funderingsonderzoek verplicht (of reeds beschikbare informatie)</td></tr>
+</tbody></table></div>
+<div class="callout"><p><strong>Betrouwbaarheid.</strong> Zijn er onderzoeksgegevens van het pand zelf, dan geldt de klasse als <em>vastgesteld</em>. Zo niet, dan wordt uitgegaan van vergelijkbare panden in de buurt (<em>afgeleid</em>) of van een modelanalyse. Die laatste twee zijn indicatief en minder betrouwbaar. Het Funderingscijfer op deze site is ook zo'n indicatie op basis van publieke data, en geen officiële risicoklasse.</p></div>
+
+<h2 id="taxatie">Hoe gaat de taxateur ermee om?</h2>
+<ol>
+<li><strong>Inzage vóór acceptatie.</strong> De taxateur raadpleegt de Funderingsrisico-inschatting vóórdat de opdracht wordt geaccepteerd.</li>
+<li><strong>Verkennend onderzoek bij D of E.</strong> Is dat nog niet aanwezig, dan is het verplicht vóór acceptatie van de opdracht.</li>
+<li><strong>Onderzoeken als bijlage.</strong> Resultaten van onderzoeken worden als pdf-bijlage bij het taxatierapport gevoegd.</li>
+<li><strong>Onjuiste gegevens terugmelden.</strong> Nieuwe of onjuiste informatie wordt teruggemeld via de terugmeldmogelijkheid die in de Funderingsrisico-inschatting staat vermeld.</li>
+<li><strong>Wijzigen kan tot fixatie.</strong> Aanpassingen zijn mogelijk tot het rapport is gefixeerd.</li>
+</ol>
+<h3>Verplichte voorwaarden bij risicoklasse D of E</h3>
+<p>Bij klasse D of E moet ten minste één van deze drie aanwezig zijn:</p>
+<div class="tblw"><table class="tbl">
+<thead><tr><th>Stuk</th><th>Geldigheid</th></tr></thead>
+<tbody>
+<tr><td>Verkennend funderingsonderzoek</td><td>Jonger dan <strong>3 jaar</strong></td></tr>
+<tr><td>Uitgebreid funderingsonderzoek</td><td>Jonger dan <strong>5 jaar</strong> bij klasse <em>matig</em>, <em>redelijk</em> of <em>voldoende</em>; <strong>onbeperkt</strong> bij klasse <em>onvoldoende</em> of <em>slecht</em></td></tr>
+<tr><td>Bewijs van funderingsherstel</td><td>Aantoonbaar herstel van de fundering</td></tr>
+</tbody></table></div>
+<p>Heeft het verkennend onderzoek uitkomst <strong>hoog</strong>, of het uitgebreid onderzoek klasse <strong>onvoldoende</strong> of <strong>slecht</strong>? Dan worden de <strong>indicatieve herstelkosten</strong> opgenomen in zowel de Funderingsrisico-inschatting als het taxatierapport.</p>
+
+<h2 id="nhg">NHG-toetskader funderingsrisico</h2>
+<p>Funderingsproblemen kunnen grote gevolgen hebben voor de betaalbaarheid. Nu het taxatierapport het risico en de indicatieve herstelkosten zichtbaar maakt, hanteert NHG één standaard voor de beoordeling. Het doel: consumenten beschermen tegen voorzienbare financiële risico's en verantwoord financieren, nu en in de toekomst.</p>
+<div class="flow">
+<div class="info"><h3>1 · Funderingsrisico-inschatting</h3><p><strong>A, B of C:</strong> geen verkennend onderzoek nodig. NHG stelt geen nadere eisen.</p><p><strong>D of E:</strong> verkennend funderingsonderzoek verplicht, of de taxateur gebruikt al beschikbare informatie.</p></div>
+<div class="info"><h3>2 · Verkennend onderzoek</h3><p><strong>Laag of midden:</strong> geen vervolgstap. NHG stelt geen nadere eisen.</p><p><strong>Hoog:</strong> het toetskader is van toepassing.</p></div>
+<div class="warn"><h3>3 · Toetskader</h3><p>De <strong>indicatieve herstelkosten</strong> tellen mee bij het bepalen van de financieringslast.</p><p>Ze tellen <strong>niet</strong> mee voor de NHG-kostengrens of de LTV.</p></div>
+</div>
+<h3>Hoe wordt de financieringslast bepaald?</h3>
+<ul>
+<li>Uitgangspunt zijn de <strong>indicatieve herstelkosten</strong> uit het taxatierapport. Heeft de taxateur een andere kosteninschatting gemaakt, dan geldt die.</li>
+<li><strong>Vrij besteedbare eigen middelen boven € 25.000</strong> mogen op dat bedrag in mindering worden gebracht.</li>
+<li>Over het resterende bedrag wordt de financieringslast berekend als <strong>annuïtaire lening</strong> met een looptijd van <strong>maximaal 30 jaar</strong>, tegen de <strong>AFM-toetsrente</strong> voor hypotheken.</li>
+<li>Die last gaat <strong>af van de maximaal toegestane financieringslast</strong>. De leencapaciteit van de koper daalt daardoor.</li>
+<li>Wil de klant de fundering direct laten herstellen? Dan gelden de regels voor <strong>kwaliteitsverbetering</strong>.</li>
+</ul>
+<p>NHG zal een <strong>uitgebreid</strong> onderzoek nooit verplicht stellen: voor de leencapaciteit is de uitkomst van het verkennend onderzoek het enige uitgangspunt. Een woning met uitkomst "hoog" is in veel gevallen dus nog steeds te financieren. Bij financieringen <strong>zonder NHG</strong> kan een geldverstrekker wel aanvullende eisen stellen.</p>
+<h3>Wanneer blijven de herstelkosten buiten beschouwing?</h3>
+<div class="two">
+<div><h3>Uitzonderingen (oordeel geldverstrekker)</h3><ul>
+<li>Bij <strong>ontslag uit hoofdelijke aansprakelijkheid</strong>. Zonder verhoging van de lening is wel een risico-inschatting nodig, en bij klasse D of E een verkennend onderzoek.</li>
+<li>Bij <strong>noodzakelijke kwaliteitsverbetering</strong></li>
+<li>Bij het <strong>realiseren van woningbehoud</strong></li></ul></div>
+<div><h3>Waarom?</h3><ul>
+<li>Herstel kan jarenlang worden uitgesteld doordat het afhangt van buren of de VvE.</li>
+<li>Consumenten mogen niet onnodig worden beperkt in het onderhouden of verbeteren van hun woning.</li>
+<li>Woningbehoud of -verbetering kan zwaarder wegen dan het meewegen van toekomstig herstel.</li></ul></div>
+</div>
+
+<h2 id="rekenhulp">Rekenhulp: financieringslast van de herstelkosten</h2>
+<p>Bereken indicatief welke maandlast NHG meetelt. Vul de herstelkosten uit het taxatierapport in en de actuele AFM-toetsrente.</p>
+<div class="calc">
+<div class="row">
+<div><label for="cK">Indicatieve herstelkosten</label><input id="cK" inputmode="numeric" value="€ 60.000"></div>
+<div><label for="cE">Vrij besteedbaar eigen geld</label><input id="cE" inputmode="numeric" value="€ 0"></div>
+<div><label for="cR">AFM-toetsrente (%)</label><input id="cR" inputmode="decimal" value="5,0"></div>
+<div><label for="cL">Looptijd (jaar, max. 30)</label><input id="cL" inputmode="numeric" value="30"></div>
+</div>
+<div class="res">
+<div><div class="k">Aftrek eigen geld</div><div class="v" id="oA">€ 0</div></div>
+<div><div class="k">Mee te tellen bedrag</div><div class="v" id="oB">€ 0</div></div>
+<div class="hl"><div class="k">Financieringslast / maand</div><div class="v" id="oM">€ 0</div></div>
+</div>
+<p class="small" style="margin-top:12px">Eigen geld telt alleen mee voor het deel boven € 25.000. Deze maandlast gaat af van de maximaal toegestane financieringslast. De rekenhulp is indicatief en geen leencapaciteitsberekening; de geldverstrekker en de actuele NHG Voorwaarden &amp; Normen zijn leidend.</p>
+</div>
+
+<h2 id="hybride">Hybride taxatie</h2>
+<ul>
+<li>Bij risicoklasse <strong>A, B of C</strong> is een hybride taxatie toegestaan.</li>
+<li>Bij risicoklasse <strong>D of E</strong> is een verkennend funderingsonderzoek altijd verplicht, ook bij een hybride taxatie. Bij uitkomst <em>laag</em> of <em>midden</em> kan de hybride taxatie worden afgerond; bij <em>hoog</em> is een fysieke taxatie verplicht.</li>
+<li>Is er <strong>geen Funderingsrisico-inschatting</strong> bekend, dan is een hybride taxatie niet mogelijk.</li>
+</ul>
+
+<h2 id="vragen">Veelgestelde vragen</h2>
+<div class="faq">
+<details><summary>Is een verkennend funderingsonderzoek persoons- of objectgebonden?</summary><p>Het onderzoek hoort bij het pand, niet bij degene die het liet uitvoeren. Een koper, taxateur of volgende eigenaar kan het gebruiken zolang adres, scope en omstandigheden nog kloppen. De taxateur beoordeelt zelf of het nog bruikbaar is. Een verkennend onderzoek is maximaal drie jaar bruikbaar.</p></details>
+<details><summary>Geeft een risicoklasse of onderzoek blijvende zekerheid?</summary><p>Nee. Het is een momentopname. Kijk daarom ook naar meetreeksen, scheurontwikkeling, grondwater en eventueel eerder herstel. Blijft er twijfel, dan ligt monitoring of verder onderzoek voor de hand.</p></details>
+<details><summary>Wanneer is funderingsherstel voldoende aangetoond?</summary><p>Een offerte en factuur zijn niet genoeg. Verzamel ook de opleverdocumenten, constructieve stukken, de vergunning en eventuele garanties. Laat het herstel daarna verwerken via de terugmeldmogelijkheid, zodat de risicoklasse van het pand wordt aangepast. Bewaar een compleet opleverdossier.</p></details>
+<details><summary>Wat betekent "uitgebreid onderzoek nodig" voor de financiering?</summary><p>Bij uitkomst "hoog" van het verkennend onderzoek wordt uitgebreider onderzoek aangeraden, maar dat is voor NHG geen voorwaarde. NHG rekent met de financieringslast van de indicatieve herstelkosten, waardoor de leencapaciteit kan dalen. Zonder NHG kan de geldverstrekker aanvullende eisen stellen.</p></details>
+<details><summary>Wat als gemeentelijke informatie traag, onvolledig of onjuist is?</summary><p>Kijk bij een woning in een risicogebied ook in de gemeentelijke dossiers en houd rekening met extra doorlooptijd bij verkoop of taxatie.</p></details>
+<details><summary>Is er een vangnet als een woning met klasse D of E moeilijk verkoopbaar blijkt?</summary><p>Er is geen algemeen landelijk verkoopvangnet. Klasse D of E betekent ook niet automatisch dat de woning onverkoopbaar is. Laat vooruitlopend op de taxatie erkend onderzoek uitvoeren en laat aantoonbare fouten in de gegevens corrigeren.</p></details>
+</div>
+
+<p class="src">Bronnen: toelichting NHG op het toetskader funderingsrisico en toelichting NRVT op de wijzigingen per 1 januari 2027 (november 2026). Samengevat en vereenvoudigd; de actuele NHG Voorwaarden &amp; Normen, NRVT-richtlijnen en het beleid van de geldverstrekker zijn leidend.</p>
+</article></main>
+<script>
+(function(){
+  const $=id=>document.getElementById(id);
+  const eur=n=>'€ '+Math.round(n).toLocaleString('nl-NL');
+  const num=s=>{s=String(s).replace(/[^\d,.-]/g,'');if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');else s=s.replace(/\./g,'');const v=parseFloat(s);return isNaN(v)?0:v;};
+  function fmtEur(el){const v=num(el.value);el.value=v?eur(v):'€ 0';}
+  function calc(){
+    const K=Math.max(0,num($('cK').value)),E=Math.max(0,num($('cE').value));
+    const r=Math.max(0,num($('cR').value))/100/12;
+    const n=Math.min(30,Math.max(1,Math.round(num($('cL').value))||30))*12;
+    const af=Math.min(K,Math.max(0,E-25000)),B=K-af;
+    const m=B<=0?0:(r===0?B/n:B*r/(1-Math.pow(1+r,-n)));
+    $('oA').textContent=eur(af);$('oB').textContent=eur(B);
+    $('oM').textContent='€ '+m.toLocaleString('nl-NL',{minimumFractionDigits:2,maximumFractionDigits:2});
+  }
+  ['cK','cE'].forEach(id=>{const el=$(id);
+    el.addEventListener('input',()=>{const pos=el.value.length-el.selectionStart;const v=num(el.value);el.value=v?eur(v):'';try{const p=Math.max(0,el.value.length-pos);el.setSelectionRange(p,p);}catch(e){}calc();});
+    el.addEventListener('blur',()=>{fmtEur(el);calc();});});
+  ['cR','cL'].forEach(id=>$(id).addEventListener('input',calc));
+  calc();
+})();
+</script>
+<!-- fc-footer -->
+<style>
+.fcfoot{text-align:left;background:#00243f;color:rgba(255,255,255,.7);font-family:'Outfit','Segoe UI',Arial,sans-serif;font-size:14px;line-height:1.6;margin-top:48px}
+.fcfoot-in{max-width:1080px;margin:0 auto;padding:40px 16px 28px}
+.fcfoot-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}
+.fcfoot-brand{font-family:'Fraunces',Georgia,serif;font-weight:900;font-size:20px;color:#fff;text-decoration:none}
+.fcfoot-brand span{color:#E5A138}
+.fcfoot p{margin:8px 0 0}
+.fcfoot h4{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#E5A138;margin:0 0 10px}
+.fcfoot ul{list-style:none;margin:0;padding:0}
+.fcfoot li{margin:0 0 6px}
+.fcfoot a{color:rgba(255,255,255,.85);text-decoration:none}
+.fcfoot a:hover{color:#fff;text-decoration:underline;text-decoration-color:#E5A138;text-underline-offset:3px}
+.fcfoot-disc{margin-top:32px;padding:18px 20px;border-radius:10px;background:rgba(255,255,255,.05);border-left:3px solid #E5A138;font-size:13px;color:rgba(255,255,255,.65)}
+.fcfoot-disc strong{color:#fff}
+.fcfoot-disc p{margin:0 0 8px}.fcfoot-disc p:last-child{margin:0}
+.fcfoot-bottom{margin-top:20px;font-size:12px;color:rgba(255,255,255,.4)}
+@media(max-width:720px){.fcfoot-grid{grid-template-columns:1fr 1fr}.fcfoot-grid>div:first-child{grid-column:1/-1}}
+@media print{.fcfoot{display:none}}
+</style>
+<footer class="fcfoot"><div class="fcfoot-in">
+<div class="fcfoot-grid">
+<div>
+<a class="fcfoot-brand" href="/">Funderingscijfer<span>.</span>nl</a>
+<p>Gratis indicatie van het funderingsrisico van uw woning, op basis van publieke bronnen. Geen account, geen opslag, geen advertenties.</p>
+</div>
+<div>
+<h4>Funderingscijfer</h4>
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="/achtergrond.html">Achtergrond</a></li>
+<li><a href="/over.html">Over</a></li>
+<li><a href="/oproep.html">Oproep</a></li>
+<li><a href="/opinie.html">Opinie</a></li>
+<li><a href="/nvm-standpunt.html">NVM standpunt</a></li>
+</ul>
+</div>
+<div>
+<h4>Andere tools</h4>
+<ul>
+<li><a href="https://www.woningcijfer.nl" target="_blank" rel="noopener">Woningcijfer.nl</a></li>
+<li><a href="https://www.klimaatcijfer.nl" target="_blank" rel="noopener">Klimaatcijfer.nl</a></li>
+<li><a href="https://www.pensioencijfer.nl" target="_blank" rel="noopener">Pensioencijfer.nl</a></li>
+<li><a href="https://www.hypotheekcijfer.nl" target="_blank" rel="noopener">Hypotheekcijfer.nl</a></li>
+<li><a href="https://www.pandwise.nl" target="_blank" rel="noopener">Pandwise.nl</a></li>
+</ul>
+</div>
+</div>
+<div class="fcfoot-disc">
+<p><strong>Disclaimer.</strong> Het Funderingscijfer is een indicatieve, geautomatiseerde inschatting op basis van openbare gegevens (o.a. PDOK, BAG, BRO-bodemkaart, AHN4 en de RVO-kaart indicatieve aandachtsgebieden funderingsproblematiek). Er is geen inspectie van het pand uitgevoerd. De uitkomst is geen taxatie, geen funderingsrisicorapport of KCAF-label, geen QuickScan of bouwkundig oordeel en geen financieel, juridisch of hypotheekadvies.</p>
+<p>Aan de uitkomst kunnen geen rechten worden ontleend. Brongegevens kunnen onvolledig, verouderd of onjuist zijn, en het werkelijke funderingstype en de staat van de fundering kunnen afwijken. Laat bij twijfel, en altijd vóór een aankoop- of financieringsbeslissing, funderingsonderzoek uitvoeren en raadpleeg een taxateur, bouwkundige of adviseur. Funderingscijfer.nl aanvaardt geen aansprakelijkheid voor schade die voortvloeit uit het gebruik van deze website of de getoonde informatie.</p>
+<p>Ingevoerde adressen worden niet opgeslagen; de gegevens worden rechtstreeks in uw browser opgehaald bij de genoemde publieke bronnen. Opiniestukken en de oproep op deze site geven de persoonlijke visie van de auteur weer.</p>
+</div>
+<div class="fcfoot-bottom">© 2026 Funderingscijfer.nl · onafhankelijk initiatief, niet gelieerd aan KCAF, commerciële dataleveranciers, RVO of de overheid</div>
+</div></footer>
+<!-- /fc-footer -->
+</body>
+</html>
